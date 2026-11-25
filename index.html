@@ -10,14 +10,19 @@
   <title>PocketQuill — Personal finance</title>
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="./assets/PocketQuill-03-wallet.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-180.png">
   <link rel="stylesheet" href="./styles.css">
-  <script type="module" src="./app.js"></script>
+  
+<link rel="stylesheet" href="./terms.css"><script type="module" src="./terms-entry.mjs"></script>
 </head>
 <body>
+<p id="terms-loading">Opening Terms of Service…</p><noscript>Enable JavaScript to open this app.</noscript>
+<template id="application-template" data-entry="./app.js">
   <a class="skip" href="#content">Skip to content</a>
   <div id="app"><main id="content" class="boot"><p>Opening PocketQuill…</p></main></div>
   <div id="notice" class="notice" role="status" aria-live="polite"></div>
   <noscript><p>PocketQuill requires JavaScript to open the encrypted vault.</p></noscript>
+</template>
 </body>
 </html>
