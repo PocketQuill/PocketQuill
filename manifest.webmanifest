@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "PocketQuill",
+  "short_name": "PocketQuill",
+  "description": "PocketQuill is a free, offline-capable personal finance app. Import bank CSVs, review transactions, track credit cards, due dates, and collections, and customize your dashboard. Your records stay in an encrypted vault on your device.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f6f1",
+  "theme_color": "#23342d",
+  "icons": [
+    { "src": "./assets/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./assets/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

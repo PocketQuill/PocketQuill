@@ -1,0 +1,27 @@
+version,record_type,id,currency,lock_minutes,active_layout,name,kind,balance,updated_at,parent_id,statement_balance,credit_limit,purchase_apr,promo_apr,promo_expiration,minimum_payment,due_date,date,amount,category_id,status,match_id,notes,bank_ref,source_key,fingerprint,duplicate_of,owner,agency,certainty,last_payment,case_ref,deadline,config
+1,settings,settings,USD,10,standard-layout,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,dashboard_layout,standard-layout,,,,Overview,,,,,,,,,,,,,,,,,,,,,,,,,,,,"[{""key"":""cash"",""mode"":""summary""},{""key"":""spending"",""mode"":""chart""},{""key"":""cards"",""mode"":""summary""},{""key"":""debt"",""mode"":""summary""}]"
+1,category,category-groceries,,,,Groceries,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-dining,,,,Dining,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-transport,,,,Transport,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-housing,,,,Housing,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-utilities,,,,Utilities,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-shopping,,,,Shopping,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-health,,,,Health,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-income,,,,Income,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,category,category-other,,,,Other,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+1,account,maple-checking,,,,Maple Checking,checking,3875.40,2026-11-18,,,,,,,,,,,,,,,,,,,,,,,,,
+1,account,juniper-card,,,,Juniper Card,credit,,2026-11-18,,,,,,,,,,,,,,,,,,,,,,,,,
+1,card_details,juniper-terms,,,,,,845.20,2026-11-18,juniper-card,683.15,4200,19.99,0,2026-12-19,35,2026-11-29,,,,,,,,,,,,,,,,,
+1,transaction,sample-groceries,,,,"Brookside Market, downtown",,,,maple-checking,,,,,,,,2026-11-10,-79.45,category-groceries,approved,,,,,,,,,,,,,
+1,transaction,sample-payroll,,,,Example payroll,,,,maple-checking,,,,,,,,2026-11-14,1800,category-income,approved,,,,,,,,,,,,,
+1,transaction,card-payment-debit,,,,Juniper payment,,,,maple-checking,,,,,,,,2026-11-13,-120,,approved,card-payment-credit,,,,,,,,,,,,
+1,transaction,card-payment-credit,,,,Payment received,,,,juniper-card,,,,,,,,2026-11-14,120,,approved,card-payment-debit,,,,,,,,,,,,
+1,debt,sample-debt,,,,Example Orthodontics,,500,,,,,,,,,,,,,active_collection,,,,,,,Northbank Receivables,Cedar Desk,disputed,2026-07-15,DEMO-CASE,2026-12-01,
+1,debt,paid-utility,,,,Former Utility,,0,,,,,,,,,,,,,paid_off,,,,,,,,,confirmed,2026-08-01,,,
+1,call_note,sample-call,,,,,,,,sample-debt,,,,,,,,2026-11-13,,,,,"Asked for a written breakdown, including fees.
+Agent said ""next week"".",,,,,,,,,,,
+1,call_note,sample-follow-up,,,,,,,,sample-debt,,,,,,,,2026-11-20,,,,,Requested an update.,,,,,,,,,,,
+1,legal_note,sample-legal,,,,,,,,sample-debt,,,,,,,,2026-11-16,,,,,Entered the fictional deadline in the calendar.,,,,,,,,,,,
+1,calendar_item,internet-bill,,,,Internet bill,,,,,,,,,,,,2026-11-28,60,,,,Synthetic example.,,,,,,,,,,,
+1,bank_mapping,maple-mapping,,,,Maple CSV,,,,maple-checking,,,,,,,,,,,,,,,,,,,,,,,,"{""date"":""Date"",""name"":""Description"",""amount"":""Amount"",""debit"":"""",""credit"":"""",""reference"":""Transaction ID"",""dateFormat"":""ymd"",""amountMode"":""signed"",""decimal"":""dot"",""sign"":""normal"",""delimiter"":""auto""}"

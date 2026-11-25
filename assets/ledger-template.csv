@@ -1,0 +1,1 @@
+version,record_type,id,currency,lock_minutes,active_layout,name,kind,balance,updated_at,parent_id,statement_balance,credit_limit,purchase_apr,promo_apr,promo_expiration,minimum_payment,due_date,date,amount,category_id,status,match_id,notes,bank_ref,source_key,fingerprint,duplicate_of,owner,agency,certainty,last_payment,case_ref,deadline,config
