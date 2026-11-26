@@ -1,8 +1,8 @@
-const VERSION = '0bf2e4cf886257f55a9d';
+const VERSION = 'f2d191e678523dc5b330';
 const scope = new URL(self.registration.scope);
 const prefix = 'ledger-local-static:' + scope.pathname + ':';
 const cacheName = prefix + VERSION;
-const assets = ["terms.mjs","terms-ui.mjs","terms-entry.mjs","terms.css","index.html","styles.css","app.js","model.js","vault.js","csv.js","bank.js","views.js","forms.js","manifest.webmanifest","assets/icon-192.png","assets/icon-512.png","assets/icon-maskable-512.png","assets/apple-touch-180.png","assets/favicon-32.png","assets/PocketQuill-03-wallet.svg","assets/ledger-template.csv","assets/ledger-sample.csv","assets/CSV-FIELD-GUIDE.md","terms.json","privacy.html","privacy.css"];
+const assets = ["terms.mjs","terms-ui.mjs","terms-entry.mjs","terms.css","index.html","styles.css","app.js","model.js","vault.js","csv.js","bank.js","views.js","forms.js","manifest.webmanifest","assets/icon-192.png","assets/icon-512.png","assets/icon-maskable-512.png","assets/apple-touch-180.png","assets/favicon-32.png","assets/PocketQuill-03-wallet.svg","assets/ledger-template.csv","assets/ledger-sample.csv","assets/CSV-FIELD-GUIDE.md","terms.json","privacy.html","privacy.css","consent.mjs","LICENSE","THIRD-PARTY-NOTICES.md"];
 const urls = new Set(assets.map(path => new URL(path, scope).href));
 const index = new URL('index.html', scope).href;
 
